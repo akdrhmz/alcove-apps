@@ -1,8 +1,8 @@
-# HomeCore Apps
+# Alcove Apps
 
-**Docker Compose templates for 27 applications** used by the HomeCore store, plus a single-file catalog (`index.json`).
+**Docker Compose templates for 27 applications** used by the Alcove store, plus a single-file catalog (`index.json`).
 Each application lives in its own folder with a runnable `compose.yaml`: `git clone` and `docker compose up -d` is all it takes.
-HomeCore reads `index.json` for the name, description, category, icon and default port to render store cards.
+Alcove reads `index.json` for the name, description, category, icon and default port to render store cards.
 
 - **Plain Docker Compose:** no custom syntax; every folder is a standalone stack.
 - **Single source:** description, port and icon metadata live only in `index.json`, never duplicated inside compose files.
@@ -13,8 +13,8 @@ HomeCore reads `index.json` for the name, description, category, icon and defaul
 ## Quick start
 
 ```bash
-git clone https://github.com/akdrhmz/homecore-apps.git
-cd homecore-apps/apps/jellyfin
+git clone https://github.com/akdrhmz/alcove-apps.git
+cd alcove-apps/apps/jellyfin
 docker compose up -d
 ```
 
@@ -76,7 +76,7 @@ scripts/validate.py        schema/parse validation
 ```json
 {
   "schema": 1,
-  "name": "HomeCore Apps",
+  "name": "Alcove Apps",
   "revision": "2026.12.24-1",
   "updated": "2026-12-24",
   "apps": [
@@ -103,7 +103,7 @@ scripts/validate.py        schema/parse validation
 | `category` | network · media · productivity · monitoring · storage · smarthome · tools |
 | `tagline_tr` / `tagline_en` | One-line short description (card subtitle) |
 | `desc_tr` / `desc_en` | Short paragraph description |
-| `icon`, `tone` | HomeCore UI icon and color tone |
+| `icon`, `tone` | Alcove UI icon and color tone |
 | `logo` (optional) | Logo slug |
 | `default_port` | Default for `${PORT:-N}` |
 | `image` | Main image (same as compose) |
@@ -141,4 +141,4 @@ Türkçe sürüm: [README.md](README.md)
 
 ---
 
-This repository is a template catalog prepared for HomeCore. Images, names and trademarks of the listed applications belong to their respective owners and are subject to their own licenses and terms.
+This repository is a template catalog prepared for Alcove. Images, names and trademarks of the listed applications belong to their respective owners and are subject to their own licenses and terms.

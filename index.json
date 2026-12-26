@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "name": "HomeCore Apps",
-  "revision": "2026.12.24-1",
-  "updated": "2026-12-24",
+  "name": "Alcove Apps",
+  "revision": "2026.12.26-1",
+  "updated": "2026-12-26",
   "apps": [
     {
       "id": "adguardhome",
@@ -396,8 +396,8 @@
       "category": "tools",
       "tagline_tr": "Tarayıcı içinden tam Linux XFCE masaüstü (KasmVNC)",
       "tagline_en": "Full Linux XFCE desktop streamed directly in your browser",
-      "desc_tr": "HomeCore Uzak Masaüstü penceresinin içinde ses ve pano destekli tam Linux masaüstü ortamı çalıştırır.",
-      "desc_en": "Runs a complete Linux desktop accessible inside HomeCore Remote Desktop via KasmVNC.",
+      "desc_tr": "Alcove Uzak Masaüstü penceresinin içinde ses ve pano destekli tam Linux masaüstü ortamı çalıştırır.",
+      "desc_en": "Runs a complete Linux desktop accessible inside Alcove Remote Desktop via KasmVNC.",
       "icon": "monitor",
       "logo": "linuxserver-io",
       "tone": "violet",

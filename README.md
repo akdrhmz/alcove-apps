@@ -1,8 +1,8 @@
-# HomeCore Apps
+# Alcove Apps
 
-HomeCore mağazasının kullandığı **27 uygulamanın Docker Compose şablonları** ve tek dosyalık kataloğu (`index.json`).
+Alcove mağazasının kullandığı **27 uygulamanın Docker Compose şablonları** ve tek dosyalık kataloğu (`index.json`).
 Her uygulama kendi klasöründe çalışır bir `compose.yaml` ile durur: `git clone` edip `docker compose up -d` demek yeterlidir.
-HomeCore ise `index.json`'dan adı, açıklaması, kategorisi, ikonu ve varsayılan portunu okuyup mağaza kartı olarak gösterir.
+Alcove ise `index.json`'dan adı, açıklaması, kategorisi, ikonu ve varsayılan portunu okuyup mağaza kartı olarak gösterir.
 
 - **Klasik Docker Compose:** özel söz dizimi yok; her klasör bağımsız bir stack.
 - **Tek kaynak:** açıklama, port ve ikon bilgisi tek yerde, `index.json`'da; compose dosyalarında tekrar yok.
@@ -13,8 +13,8 @@ HomeCore ise `index.json`'dan adı, açıklaması, kategorisi, ikonu ve varsayı
 ## Hızlı başlangıç
 
 ```bash
-git clone https://github.com/akdrhmz/homecore-apps.git
-cd homecore-apps/apps/jellyfin
+git clone https://github.com/akdrhmz/alcove-apps.git
+cd alcove-apps/apps/jellyfin
 docker compose up -d
 ```
 
@@ -76,7 +76,7 @@ scripts/validate.py        şema/çözümleme doğrulaması
 ```json
 {
   "schema": 1,
-  "name": "HomeCore Apps",
+  "name": "Alcove Apps",
   "revision": "2026.12.24-1",
   "updated": "2026-12-24",
   "apps": [
@@ -103,7 +103,7 @@ scripts/validate.py        şema/çözümleme doğrulaması
 | `category` | network · media · productivity · monitoring · storage · smarthome · tools |
 | `tagline_tr` / `tagline_en` | Tek satır kısa açıklama (kart başlığı) |
 | `desc_tr` / `desc_en` | Kısa paragraf açıklama |
-| `icon`, `tone` | HomeCore arayüz ikonu ve renk tonu |
+| `icon`, `tone` | Alcove arayüz ikonu ve renk tonu |
 | `logo` (opsiyonel) | Logo kısayolu |
 | `default_port` | `${PORT:-N}` varsayılanı |
 | `image` | Ana imaj (compose ile aynı) |
@@ -141,4 +141,4 @@ English version: [README.en.md](README.en.md)
 
 ---
 
-Bu depo HomeCore için hazırlanmış bir şablon kataloğudur. Listelenen uygulamaların imajları, adları ve markaları kendi sahiplerinin lisans ve koşullarına tabidir.
+Bu depo Alcove için hazırlanmış bir şablon kataloğudur. Listelenen uygulamaların imajları, adları ve markaları kendi sahiplerinin lisans ve koşullarına tabidir.

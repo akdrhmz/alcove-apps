@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Validate the HomeCore Apps static catalog (index.json + apps/<id>/compose.yaml)."""
+"""Validate the Alcove Apps static catalog (index.json + apps/<id>/compose.yaml)."""
 import json
 import os
 import re
